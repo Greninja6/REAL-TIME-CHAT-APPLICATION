@@ -6,7 +6,11 @@ DOMAIN: FRONTEND DEVELOPER
 MENTOR: NEELA SANTOSH
 
 #DESCRIPTION
-This project is a real-time chat web application developed to demonstrate instant communication between multiple users over the internet. The main feature is live message synchronization using WebSockets, allowing messages to appear instantly without refreshing the page. The application also stores message history in a local JSON file so previous chats remain available even after restarting the server. The interface is responsive and user-friendly, providing a smooth chatting experience similar to modern messaging platforms.
+This project is a real-time chat web application developed to demonstrate instant communication between multiple users over the internet. The main feature of the system is live message synchronization using WebSockets, allowing messages to appear immediately without requiring any page refresh. When one user sends a message, it is broadcast to all connected users in real time, creating a seamless communication experience similar to modern messaging platforms.
+
+The application also stores message history inside a local JSON file so that previous conversations remain available even after restarting the server. Users can open the chat and still view older messages, which improves usability and makes the application feel more practical and realistic. The interface is designed to be clean and responsive, with proper message alignment, readable text, and clear separation between sent and received messages.
+
+The goal of this project is to demonstrate understanding of interactive web applications, real-time data handling, and UI responsiveness. It highlights knowledge of component-based frontend design, event-based communication, and handling live updates in a browser environment. The platform works smoothly across desktop and mobile devices, providing a consistent chatting experience.
 
 #TECHNOLOGY USED:
 React.js for dynamic user interface and component-based structure
