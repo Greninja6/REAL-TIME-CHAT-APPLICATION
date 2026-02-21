@@ -6,18 +6,24 @@ DOMAIN: FRONTEND DEVELOPER
 MENTOR: NEELA SANTOSH
 
 #DESCRIPTION
-This project is a real-time chat web application developed to demonstrate instant communication between multiple users over the internet. The main feature of the system is live message synchronization using WebSockets, allowing messages to appear immediately without requiring any page refresh. When one user sends a message, it is broadcast to all connected users in real time, creating a seamless communication experience similar to modern messaging platforms.
+This project is a basic real-time chat web application created to understand how instant messaging works between multiple users in a browser. The main goal of the project is learning how messages can be sent and received instantly without refreshing the page. The application is not a full social platform but a simple demonstration of real-time communication.
 
-The application also stores message history inside a local JSON file so that previous conversations remain available even after restarting the server. Users can open the chat and still view older messages, which improves usability and makes the application feel more practical and realistic. The interface is designed to be clean and responsive, with proper message alignment, readable text, and clear separation between sent and received messages.
+Users can open the chat page and send text messages which immediately appear on other connected screens. This happens using WebSocket communication so the page does not reload every time a message is sent. The system only supports basic text chatting and does not include user accounts, profile pictures, typing indicators, or message reactions.
 
-The goal of this project is to demonstrate understanding of interactive web applications, real-time data handling, and UI responsiveness. It highlights knowledge of component-based frontend design, event-based communication, and handling live updates in a browser environment. The platform works smoothly across desktop and mobile devices, providing a consistent chatting experience.
+The application stores chat history inside a local JSON file so messages are still visible after restarting the server. This helps demonstrate persistence in a simple way without using a database. The stored messages are loaded again when the application starts.
+
+The interface is intentionally minimal. Messages appear in a simple chat box with separation between sent and received text. The layout adjusts on different screen sizes so it can be used on both desktop and mobile browsers. The focus of the project is functionality rather than complex styling.
+
+This project helped in understanding event-based communication, server-client interaction, and handling live updates in a browser. It demonstrates how frontend and backend communicate continuously instead of traditional request-response behavior.
+
+Overall, the project represents a beginner-level implementation of a live chat system showing the basic working idea of messaging applications using simple technologies.
 
 #TECHNOLOGY USED:
-React.js for dynamic user interface and component-based structure
-Socket.io (WebSockets) for real-time communication between client and server
-Node.js & Express.js for backend server handling connections and events
-JSON file storage for persistent message history
-CSS for chat layout, message bubbles, and responsive design
+React.js for interface structure
+Socket.io for real-time message transfer
+Node.js & Express.js for server handling
+JSON file for storing chat history
+CSS for basic chat layout
 EDITOR: Visual Studio Code
 BROWSER: Opera GX
 
